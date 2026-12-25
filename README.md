@@ -21,8 +21,9 @@ python3 -P -s main.py
 ```
 
 Writes the picture to `/output/entry.png` (falling back to `./output/`
-when `/output` is not writable). Standard library only; the original
-artwork in `asset.png` is copied byte for byte, so runs are identical.
+when `/output` is not writable). Standard library only, with no
+third-party packages needed; the original artwork in `asset.png` is
+copied byte for byte, so runs are identical.
 
 ## QC notes
 

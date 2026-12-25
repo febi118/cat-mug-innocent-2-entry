@@ -37,6 +37,8 @@ def main() -> int:
         out_dir = os.path.join(os.getcwd(), "output")
         os.makedirs(out_dir, exist_ok=True)
 
+    # Copy the artwork bytes unchanged so the output stays identical
+    # to asset.png on every run.
     dest = os.path.join(out_dir, "entry.png")
     with open(source, "rb") as src, open(dest, "wb") as dst:
         shutil.copyfileobj(src, dst)
